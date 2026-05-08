@@ -11,7 +11,7 @@ Install via Homebrew:
 brew install beam-root/tap/beamca-agent
 ```
 
-Or download directly from the [Releases](https://github.com/beam-root/releases/releases)
+Or download directly from the [Releases](https://github.com/beam-root/beamca-releases/releases)
 page — macOS binaries are signed and notarized; Linux binaries are
 plain tar.gz.
 
